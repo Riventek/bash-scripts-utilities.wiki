@@ -4,5 +4,5 @@ Here you will find out a bit more extensive documentation on the different utili
 
 # Table Of Contents
 
-* How to use the Templates
+* [How to use Bash Templates](https://github.com/Riventek/bash-scripts-utilities/wiki/HOW-TO-USE-BASH-TEMPLATES)
 
